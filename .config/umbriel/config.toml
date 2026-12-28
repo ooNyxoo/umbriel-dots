@@ -1,5 +1,5 @@
 [include]
-files = ["kbinds.toml", "workspace.toml", "shaders/plasmaflow/plasma-flow.toml", "shaders/drag.toml", "shaders/community/animation/scratchpad-drop/effect.toml"]
+files = ["kbinds.toml", "workspace.toml", "shaders/plasmaflow/plasma-flow.toml", "shaders/drag.toml"]
 
 [include.optional]
 files = ["noctalia-shaders.toml", "noctalia.toml"]
@@ -108,8 +108,12 @@ name = "notes"
 spawn_when_empty = "obsidian"
 hide_when_empty = true
 
-[animation.scratchpad]
-enabled = true
-effect = "scratchpad-drop"
-curve = "easeoutcubic"
-duration_ms = 300
+# Scratchpad animation (optional, needs the community shaders):
+#   git clone https://github.com/noctalia-dev/community-umbriel-shaders ~/.config/umbriel/shaders/community
+# then add "shaders/community/animation/scratchpad-drop/effect.toml" to the include list
+# and uncomment this block.
+# [animation.scratchpad]
+# enabled = true
+# effect = "scratchpad-drop"
+# curve = "easeoutcubic"
+# duration_ms = 300

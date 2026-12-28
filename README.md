@@ -1,6 +1,6 @@
 # umbriel-dots
 
-My [Umbriel](https://github.com/noctalia-dev/umbriel) + Noctalia rice.
+My [Umbriel](https://github.com/noctalia-dev/umbriel) + [Noctalia](https://github.com/noctalia-dev/noctalia) rice.
 
 ## What's inside
 
@@ -42,10 +42,7 @@ Then:
    ```bash
    sed -i "s|/home/nyx|$HOME|g" ~/.config/umbriel/*.toml ~/.local/state/noctalia/settings.toml
    ```
-2. Get the community shaders (the config needs them):
-   ```bash
-   git clone https://github.com/noctalia-dev/community-umbriel-shaders ~/.config/umbriel/shaders/community
-   ```
+2. Optional: the scratchpad drop animation uses the [community shaders](https://github.com/noctalia-dev/community-umbriel-shaders) and is commented out. To turn it on, follow the note in `config.toml`.
 3. Install the equaliser's audio daemon:
    ```bash
    bash ~/.config/quickshell/serp-eq/install-audio.sh
