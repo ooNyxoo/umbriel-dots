@@ -18,6 +18,7 @@ My [Umbriel](https://github.com/noctalia-dev/umbriel) + Noctalia rice.
 - umbriel, noctalia, quickshell, kitty
 - grim, imagemagick, wl-clipboard, libnotify (screenshot tool)
 - python, ttf-material-symbols-variable (launcher)
+- qt6-multimedia, curl, ffmpeg, matugen (wallpaper picker)
 - Fonts: Audiowide, Titan One
 
 My keybinds and autostart also open my own apps (Obsidian, KDE Connect, Brave, Zen and others). Change or remove those lines.
@@ -54,6 +55,6 @@ Then:
 
 ## Credits
 
-- Launcher: ported from [dhrruvsharma/shell](https://github.com/dhrruvsharma/shell) (GPL-3.0)
+- Launcher and wallpaper picker: ported from [dhrruvsharma/shell](https://github.com/dhrruvsharma/shell) (GPL-3.0)
 - Equaliser: from ilyamiro's Serpantinum, audio by [serpantinum-audio](https://github.com/ilyamiro/serpantinum-audio). See `serp-eq/LICENSE.md`
 - Shaders: [community-umbriel-shaders](https://github.com/noctalia-dev/community-umbriel-shaders)
