@@ -1,0 +1,63 @@
+#!/usr/bin/env bash
+# A still image for a wallpaper, for whatever needs a picture rather than
+# a moving one: matugen, the lock screens and the picker's cards.
+#
+#     wallpaper-still FILE
+#     wallpaper-still DIR      (a Wallpaper Engine wallpaper)
+#
+# Prints FILE itself for an image (a GIF too: matugen reads its first
+# frame). For a video it prints a frame grabbed with ffmpeg, cached in
+# ~/.cache/quickshell/wallpaper-frames and grabbed again when the video
+# is newer. Exits 1 when there's nothing to show.
+
+file=$1
+
+# A Wallpaper Engine wallpaper (its folder): linux-wallpaperengine's
+# screenshot of it once it has been drawn (scripts/wallpaper-engine), else a
+# video wallpaper's frame, else its workshop preview.
+if [[ -d $file && -f $file/project.json ]]; then
+    # A video's own frame first: the screenshot can be of it before its
+    # first whole frame was decoded (coloured blocks).
+    if command -v jq >/dev/null; then
+        type=$(jq -r '.type // "" | ascii_downcase' "$file/project.json" 2>/dev/null)
+        video=$(jq -r '.file // ""' "$file/project.json" 2>/dev/null)
+        [[ $type == video && -f $file/$video ]] && exec "$0" "$file/$video"
+    fi
+    shot=${XDG_CACHE_HOME:-$HOME/.cache}/quickshell/wallpaper-frames/we-$(basename "$file").png
+    [[ -s $shot ]] && { printf '%s\n' "$shot"; exit 0; }
+    # A scene's layers put together (scripts/wallpaper-engine stills),
+    # full-size, before the small workshop preview.
+    scene=${shot%.png}-scene.jpg
+    [[ -s $scene && ( ! -e $file/scene.pkg || ! $file/scene.pkg -nt $scene ) ]] && { printf '%s\n' "$scene"; exit 0; }
+    if command -v jq >/dev/null; then
+        preview=$(jq -r '.preview // ""' "$file/project.json" 2>/dev/null)
+        [[ -n $preview && -f $file/$preview ]] && { printf '%s\n' "$file/$preview"; exit 0; }
+    fi
+    for p in preview.jpg preview.png preview.gif; do
+        [[ -f $file/$p ]] && { printf '%s\n' "$file/$p"; exit 0; }
+    done
+    exit 1
+fi
+[[ -f $file ]] || exit 1
+
+case ${file,,} in
+    *.mp4 | *.webm | *.mkv | *.mov | *.m4v) ;;
+    *) printf '%s\n' "$file"; exit 0 ;;
+esac
+
+dir=${XDG_CACHE_HOME:-$HOME/.cache}/quickshell/wallpaper-frames
+key=$(printf '%s' "$file" | md5sum | cut -c1-16)
+out=$dir/$key.jpg
+
+if [[ ! -s $out || $file -nt $out ]]; then
+    mkdir -p "$dir"
+    tmp=$out.$$.jpg
+    # A second in, past any fade from black; the first frame for a clip
+    # shorter than that.
+    for at in 1 0; do
+        ffmpeg -nostdin -loglevel error -y -ss "$at" -i "$file" -frames:v 1 -pix_fmt yuvj420p -q:v 2 "$tmp" && [[ -s $tmp ]] && break
+    done
+    [[ -s $tmp ]] || { rm -f "$tmp"; exit 1; }
+    mv -f "$tmp" "$out"
+fi
+printf '%s\n' "$out"

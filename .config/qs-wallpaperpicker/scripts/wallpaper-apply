@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+# Everything a new wallpaper sets besides the picture on screen:
+#
+#     wallpaper-apply FILE
+#
+#   ~/.cache/current_wallpaper_source -> FILE (what Quickshell draws)
+#   ~/.cache/current_wallpaper        -> a still of it (scripts/wallpaper-still:
+#                                        FILE itself, or a video's frame), which
+#                                        the lock screens and Themes panel read
+#   (the colour scheme is left to Noctalia: see the end of this file)
+#
+# services/WallpaperEngine.qml runs it; scripts/setwall too without the shell.
+
+file=$1
+# A file, or a Wallpaper Engine wallpaper's folder.
+[[ -f $file || -f $file/project.json ]] || { echo "wallpaper-apply: '$file' not found" >&2; exit 1; }
+still=$("$(dirname "$0")/wallpaper-still" "$file") || { echo "wallpaper-apply: no still image for '$file'" >&2; exit 1; }
+
+ln -sfn "$file" "$HOME/.cache/current_wallpaper_source"
+ln -sfn "$still" "$HOME/.cache/current_wallpaper"
+# Umbriel/Noctalia port: the colour scheme is Noctalia's job (it re-themes when
+# `noctalia msg wallpaper-set` runs), so matugen is not run here.
+exit 0
