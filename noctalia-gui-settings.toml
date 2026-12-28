@@ -1,0 +1,458 @@
+config_version = 20
+
+[audio]
+enable_overdrive = true
+sound_volume = 0.9999999776482582
+spectrum_frame_rate = 120
+
+[bar]
+order = [ "Main" ]
+
+    [bar.Main]
+    background_opacity = 0.47999998927116394
+    center = [ "bar", "spacer_2", "clock", "spacer_3", "weather", "privacy" ]
+    contact_shadow = true
+    end = [ "widget_4", "activity_2", "media", "network_rx", "cat", "battery", "tray", "group:g1" ]
+    layer = "auto"
+    margin_ends = "0%"
+    radius = 14
+    radius_top_left = 0
+    radius_top_right = 0
+    start = [ "session", "workspaces", "ribbon", "active_window" ]
+    widget_spacing = 10
+
+        [bar.Main.dead_zone.actions]
+        middle = "wallpaper-random"
+        scroll_down = "workspace-switch next"
+        scroll_up = "workspace-switch prev"
+
+        [[bar.Main.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g1"
+        members = [ "notifications", "custom_button_2", "control-center" ]
+        opacity = 1.0
+        padding = 6.0
+        widget_spacing = 8
+
+[bluetooth]
+connect_when_enabled = true
+
+[control_center]
+sidebar_section = "none"
+
+    [control_center.calendar]
+    show_events_card = false
+
+    [[control_center.shortcuts]]
+    type = "wifi"
+
+    [[control_center.shortcuts]]
+    type = "bluetooth"
+
+    [[control_center.shortcuts]]
+    type = "notification"
+
+    [[control_center.shortcuts]]
+    type = "nightlight"
+
+    [[control_center.shortcuts]]
+    type = "power_profile"
+
+    [[control_center.shortcuts]]
+    type = "caffeine"
+
+[desktop_widgets]
+schema_version = 2
+widget_order = [ "desktop-widget-0000000000000002", "desktop-widget-0000000000000001" ]
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget.desktop-widget-0000000000000001]
+    box_height = 272.0
+    box_width = 2048.0
+    cx = 928.0
+    cy = 944.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "audio_visualizer"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000001.settings]
+        background = false
+        bands = 96
+        centered = false
+        mirrored = false
+        reversed = false
+        show_wave = false
+        show_when_idle = false
+
+    [desktop_widgets.widget.desktop-widget-0000000000000002]
+    box_height = 144.0
+    box_width = 704.0
+    cx = 352.0
+    cy = 540.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "noctalia/lyrics:desktop"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000002.settings]
+        background = false
+        font_size = 24
+        hide_when_idle = true
+        hide_when_no_media = true
+        shadow = true
+
+[dock]
+icon_size = 39
+item_spacing = 5
+main_axis_padding = 11
+pinned = [ "brave-browser" ]
+reserve_space = false
+show_dots = true
+smart_auto_hide = true
+
+[location]
+
+[lockscreen]
+blurred_desktop = true
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [
+    "lockscreen-login-box@WL-1",
+    "lockscreen-login-box@eDP-1",
+    "lockscreen-widget-0000000000000001",
+    "lockscreen-widget-0000000000000002"
+]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@WL-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 663.0
+    cy = 847.8206176757812
+    output = "WL-1"
+    placement_height = 1026.0
+    placement_width = 1326.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@WL-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 890.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
+    box_height = 176.0
+    box_width = 384.0
+    cx = 960.0
+    cy = 628.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
+        background = false
+        center_text = true
+        clock_style = "digital"
+        font_family = "Audiowide"
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
+    box_height = 208.0
+    box_width = 192.0
+    cx = 1824.0
+    cy = 116.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "fancy_audio_visualizer"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
+        background = false
+
+[plugin_settings."adam-gassem/pomodoro-heatmap"]
+daily-goal-minutes = 225
+long-break-minutes = 30
+rounds = 2
+short-break-minutes = 15
+sound-volume = 90
+work-minutes = 75
+
+[plugin_settings."apex077/eyecare"]
+active_duration_minutes = 25
+break_duration_seconds = 22
+
+[plugin_settings."noctalia/kaomoji"]
+notify_on_copy = false
+
+[plugin_settings."noctalia/mpvpaper"]
+video_directory = "/home/nyx/Videos/Live_Wallpapers"
+
+[plugin_settings."thepunkoff/pomodoro"]
+auto-start-breaks = true
+long-break-duration = 30
+sessions-before-long-break = 3
+short-break-duration = 15
+work-duration = 75
+
+[plugin_settings."yuuto/arch-updater"]
+panel_placement = "floating"
+panel_position = "center"
+
+[plugins]
+enabled = [
+    "dotnetrob/cat",
+    "noctalia/kaomoji",
+    "noctalia/lyrics",
+    "icefish/phone-connect",
+    "noctalia/screen_recorder",
+    "noctalia/translator",
+    "alexander/screen-toolkit",
+    "noctalia/notes",
+    "liamwh/emoji-picker",
+    "alexmnrs/github-activity",
+    "alexander/mimir",
+    "ashur-d/nvim-projects",
+    "fennstef/net-indicator",
+    "luochen1990/niri-ribbon",
+    "adam-gassem/pomodoro-heatmap",
+    "weinguyen/shell-command",
+    "alok-debnath/shelf",
+    "0rz0rz0rz/umbriel-settings",
+    "gabedunn/voxtype",
+    "nullflake/youtube-explorer"
+]
+
+    [[plugins.source]]
+    kind = "git"
+    location = "https://github.com/noctalia-dev/official-plugins"
+    name = "official"
+
+    [[plugins.source]]
+    kind = "git"
+    location = "https://github.com/noctalia-dev/community-plugins"
+    name = "community"
+
+    [[plugins.source]]
+    kind = "git"
+    location = "https://github.com/ovestokke/noctalia-plugins"
+    name = "ovestokke"
+
+[shell]
+corner_radius_scale = 1.1000000163912773
+password_style = "random"
+polkit_agent = true
+screen_time_enabled = true
+settings_window_translucent = true
+umbriel_audio_provider_enabled = true
+
+    [shell.launcher]
+    categories = false
+    category_icons_only = true
+    layout = "simple"
+
+    [shell.panel]
+    open_near_click_control_center = true
+    transparency_mode = "glass"
+
+    [shell.screenshot]
+    confirm_region = true
+
+    [shell.session]
+    grid_columns = 4
+
+    [shell.window_switcher]
+    mru = true
+
+[theme]
+builtin = "Noctalia"
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-content"
+
+    [theme.templates]
+    builtin_ids = [ "btop", "kitty", "luciole", "umbriel" ]
+    community_ids = [ "brave", "zen-browser", "telegram", "zapfast", "lazyvim", "fastfetch", "starship" ]
+
+[wallpaper]
+directory = "/home/nyx/Wallpapers"
+directory_dark = "/home/nyx/Wallpapers"
+directory_light = "/home/nyx/Wallpapers"
+transition_on_startup = true
+
+    [wallpaper.automation]
+    enabled = true
+    pause_on_fullscreen = true
+
+    [wallpaper.default]
+    path = "/home/nyx/Wallpapers/a_group_of_buildings_with_neon_lights.png"
+
+    [wallpaper.last]
+    path = "/home/nyx/Wallpapers/a_group_of_buildings_with_neon_lights.png"
+
+    [wallpaper.monitors.WL-1]
+    path = "/home/nyx/Wallpapers/a_sword_with_flowers_on_it.jpg"
+
+    [wallpaper.monitors.eDP-1]
+    path = "/home/nyx/Wallpapers/a_group_of_buildings_with_neon_lights.png"
+
+[widget.active_window]
+max_length = 250
+min_length = 0
+title_scroll = "on_hover"
+
+[widget.activity]
+type = "alexmnrs/github-activity:activity"
+
+[widget.activity_2]
+display_mode = "icon_only"
+scale = 1.1500000000000001
+type = "alexmnrs/github-activity:activity"
+
+[widget.audio_visualizer]
+mirrored = false
+
+[widget.bar]
+custom_label = "N(4a)"
+type = "icefish/phone-connect:bar"
+
+[widget.cat]
+cat_color = "on_surface"
+cat_color_mode = "custom"
+cat_size = 36
+type = "dotnetrob/cat:cat"
+walk_threshold = 10
+
+[widget.clock]
+anchor = true
+font_family = "Titan One"
+scale = 2.0
+
+[widget.custom_button_2]
+glyph = "heart-rate-monitor"
+type = "custom_button"
+
+    [widget.custom_button_2.actions]
+    left = "exec noctalia msg panel-toggle control-center screen-time"
+    middle = "exec noctalia msg plugins enable apex077/eyecare"
+    right = "exec noctalia msg plugins disable apex077/eyecare"
+
+[widget.eyecare-widget]
+type = "apex077/eyecare:eyecare-widget"
+
+[widget.media]
+art_size = 20
+hide_artist = true
+hide_when_no_media = true
+rotate_album_art = true
+
+[widget.network]
+peek = true
+vpn_status = "both"
+
+[widget.network_rx]
+visualization = "none"
+
+[widget.privacy]
+hide_inactive = true
+
+[widget.ribbon]
+type = "luochen1990/niri-ribbon:ribbon"
+
+[widget.session]
+anchor = true
+
+[widget.shelf]
+scale = 2.0
+type = "alok-debnath/shelf:shelf"
+
+[widget.spacer_2]
+length = 30
+type = "spacer"
+
+[widget.spacer_3]
+length = 30
+type = "spacer"
+
+[widget.status]
+type = "gabedunn/voxtype:status"
+
+[widget.tray]
+drawer = true
+hidden = [ "nm-applet" ]
+peek = true
+
+[widget.widget]
+enable_scroll = false
+scale = 2.0
+type = "adam-gassem/pomodoro-heatmap:widget"
+
+[widget.widget_2]
+type = "yuuto/arch-updater:widget"
+
+[widget.widget_3]
+type = "tphilippot/git_companion:widget"
+
+[widget.widget_4]
+scale = 1.1500000000000001
+type = "adam-gassem/pomodoro-heatmap:widget"

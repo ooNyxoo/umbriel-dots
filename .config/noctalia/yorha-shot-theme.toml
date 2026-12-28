@@ -1,0 +1,4 @@
+# Give the screenshot selector Noctalia's colours.
+[theme.templates.user.yorha-shot]
+input_path  = "templates/yorha-shot.json"
+output_path = "$XDG_CACHE_HOME/noctalia/yorha-shot.json"

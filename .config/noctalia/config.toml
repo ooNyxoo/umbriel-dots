@@ -1,0 +1,7 @@
+[theme.templates.user.dhr_launcher]
+input_path = "$XDG_CONFIG_HOME/noctalia/templates/dhr-colors.json.tmpl"
+output_path = "$XDG_CONFIG_HOME/quickshell/dhr-launcher/colors/Colors.json"
+
+[theme.templates.user.wallpaperpicker]
+input_path = "$XDG_CONFIG_HOME/noctalia/templates/quickshell-colors.json.tmpl"
+output_path = "$XDG_CONFIG_HOME/qs-wallpaperpicker/colors/Colors.json"

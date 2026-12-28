@@ -1,0 +1,107 @@
+[keybinds]
+
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioMicMute" = { action = "spawn wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle", repeat = false }
+"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
+"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
+"XF86AudioStop" = { action = "spawn playerctl stop", allow_when_locked = true, repeat = false }
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+
+"Mod+1" = "workspace-switch ♠"
+"Mod+2" = "workspace-switch ♥"
+"Mod+3" = "workspace-switch ♣"
+"Mod+4" = "workspace-switch ♦"
+"Mod+5" = "workspace-switch ★ --create"
+"Mod+6" = "workspace-switch ✦ --create"
+"Mod+7" = "workspace-switch ❖ --create"
+"Mod+8" = "workspace-switch ∅ --create"
+"Mod+9" = "workspace-switch ☯ --create"
+"Mod+Shift+1" = "window-move-to-workspace ♠"
+"Mod+Shift+2" = "window-move-to-workspace ♥"
+"Mod+Shift+3" = "window-move-to-workspace ♣"
+"Mod+Shift+4" = "window-move-to-workspace ♦"
+"Mod+Shift+5" = "window-move-to-workspace ★ --create"
+"Mod+Shift+6" = "window-move-to-workspace ✦ --create"
+"Mod+Shift+7" = "window-move-to-workspace ❖ --create"
+"Mod+Shift+8" = "window-move-to-workspace ∅ --create"
+"Mod+Shift+9" = "window-move-to-workspace ☯ --create"
+
+"Mod+Tab" = { action = "overview-toggle", repeat = false }
+"Mod+Escape" = { action = "overview-toggle spread", repeat = false }
+"Ctrl+Alt+Tab" = { action = "overview-toggle spread", repeat = false }
+"Alt+Tab" = "spawn noctalia msg window-switcher"
+
+"Ctrl+Shift+Escape" = { action = "scratchpad-toggle btop", repeat = false }
+"Mod+S" = { action = "scratchpad-toggle notes", repeat = false }
+
+"Mod+Left" = "window-focus-left"
+"Mod+Down" = "window-focus-down"
+"Mod+Up" = "window-focus-up"
+"Mod+Right" = "window-focus-right"
+"Mod+Shift+Left" = "column-move-left"
+"Mod+Shift+Down" = "window-move-down"
+"Mod+Shift+Up" = "window-move-up"
+"Mod+Shift+Right" = "column-move-right"
+"Mod+bracketleft" = "window-consume-left"
+"Mod+bracketright" = "window-consume-right"
+"Mod+Shift+bracketleft" = "window-consume-from-left"
+"Mod+Shift+bracketright" = "window-consume-from-right"
+
+"Mod+Z" = { action = "window-toggle-floating", repeat = false }
+"Mod+Shift+Z" = { action = "window-focus-switch-floating", repeat = false }
+"Mod+Y" = { action = "workspace-set-layout toggle", repeat = false }
+"Mod+Alt+Z" = "window-toggle-pinned"
+
+"Mod+F" = { action = "window-toggle-maximize", repeat = false }
+"Mod+Ctrl+F" = { action = "window-toggle-maximize-to-edges", repeat = false }
+"Mod+Shift+F" = { action = "window-toggle-fullscreen", repeat = false }
+"Mod+R" = "window-cycle-primary-extent"
+"Mod+Minus" = "window-modify-primary-extent -0.02"
+"Mod+Equal" = "window-modify-primary-extent +0.02"
+"Mod+Shift+Minus" = "window-modify-secondary-extent -0.02"
+"Mod+Shift+Equal" = "window-modify-secondary-extent +0.02"
+
+"Mod+WheelUp" = "window-focus-left"
+"Mod+WheelDown" = "window-focus-right"
+"Mod+Shift+WheelDown" = { action = "workspace-next", cooldown_ms = 150 }
+"Mod+Shift+WheelUp" = { action = "workspace-previous", cooldown_ms = 150 }
+"Mod+Ctrl+WheelUp" = "zoom-in"
+"Mod+Ctrl+WheelDown" = "zoom-out"
+
+"Mod+Shift+Space" = "spawn noctalia msg panel-toggle launcher"
+"Mod+Space" = "spawn qs -c dhr-launcher ipc call launcherWindow toggle"
+"Mod+X" = { action = "window-close", repeat = false }
+"Mod+Shift+Escape" = "session-quit"
+
+"Mod+Shift+L" = "spawn noctalia msg panel-toggle session"
+"Mod+L" = { action = "spawn noctalia msg session lock", repeat = false }
+"Mod+Shift+Slash" = { action = "cheatsheet-toggle", repeat = false }
+"Mod+V" = "spawn noctalia msg panel-toggle clipboard"
+# "Mod+Shift+S" = "spawn noctalia msg screenshot-region"
+"Mod+Shift+S" = "spawn qs -c yorha-shot"
+"Mod+Ctrl+S" = " spawn noctalia msg plugin noctalia/screen_recorder:service all toggle"
+# "Mod+P" = "spawn noctalia msg panel-toggle wallpaper"
+"Mod+P" = "spawn /home/nyx/.local/bin/qs-wallpaperpicker toggle"
+"Mod+Ctrl+Alt+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
+"Mod+Shift+M" = "spawn qs -c serp-eq kill || qs -c serp-eq"
+
+"Mod+Alt+S" = "spawn noctalia msg plugin alexander/screen-toolkit:service all toggle"
+"Mod+Shift+A" = "spawn noctalia msg panel-toggle noctalia/notes:panel"
+"Mod+Comma" = "spawn noctalia msg panel-toggle liamwh/emoji-picker:compact"
+"Mod+A" = "spawn noctalia msg panel-toggle alexander/mimir:chat"
+"Super+C" = { action = "spawn noctalia msg plugin alok-debnath/shelf:service all toggle", repeat = false }
+
+"Mod+Q" = { action = "spawn kitty", repeat = false }
+"Mod+T" = "spawn kitty --config /home/nyx/.config/kitty/kitty-nvim.conf nvim"
+"Mod+Shift+T" = "spawn kate"
+"Mod+Shift+W" = "spawn brave"
+"Mod+E" = "spawn luciole"
+"Mod+W" = "spawn zen-browser"
+"Mod+B" = "spawn zapfast"
+"Mod+Shift+B" = "spawn Telegram"
+"Super+Shift+XF86Assistant" = { action = "spawn voxtype record toggle", repeat = false }
+

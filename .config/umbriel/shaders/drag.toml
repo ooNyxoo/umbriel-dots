@@ -1,0 +1,5 @@
+# Only while dragging a window with the mouse: Umbriel's built-in elastic bend.
+# Dragging cannot run a custom shader, so there is no .glsl file for this one.
+
+[animation.windows_drag]
+physics = true

@@ -1,0 +1,25 @@
+# Port of the niri "plasma flow" open and close shaders.
+
+[effects.preset.plasma-open]
+kind = "animation"
+shader = "open.glsl"
+
+[effects.preset.plasma-close]
+kind = "animation"
+shader = "close.glsl"
+
+[animation]
+enabled = true
+
+[animation.beziers]
+ease-out-cubic = [0.33, 1.0, 0.68, 1.0]
+
+[animation.windows_in]
+effect = "plasma-open"
+duration_ms = 400
+curve = "ease-out-cubic"
+
+[animation.windows_out]
+effect = "plasma-close"
+duration_ms = 300
+curve = "ease-out-cubic"

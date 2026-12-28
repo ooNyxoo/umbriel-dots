@@ -1,0 +1,129 @@
+{
+    "affection": 8,
+    "chatty": 2,
+    "fur": "ginger",
+    "lastFed": 1797530054423,
+    "lastGreeting": "2026-12-17",
+    "name": "Mochi",
+    "recent": [
+        {
+            "icon": "apps",
+            "image": "file:///usr/share/icons/hicolor/256x256/apps/brave-desktop.png",
+            "key": "app:brave-browser",
+            "subtitle": "App · Access the Internet",
+            "terminal": false,
+            "title": "Brave",
+            "type": "app",
+            "value": "brave"
+        },
+        {
+            "icon": "lock",
+            "image": "",
+            "key": "trick:t-lock",
+            "subtitle": "Trick · qs ipc call lockscreen lock",
+            "terminal": false,
+            "title": "Lock",
+            "type": "cmd",
+            "value": "qs ipc call lockscreen lock"
+        },
+        {
+            "icon": "language",
+            "image": "",
+            "key": "trick:t-browser",
+            "subtitle": "Trick · firefox",
+            "terminal": false,
+            "title": "Browser",
+            "type": "cmd",
+            "value": "firefox"
+        },
+        {
+            "icon": "screenshot_region",
+            "image": "",
+            "key": "trick:t-shot",
+            "subtitle": "Trick · grimblast copy area",
+            "terminal": false,
+            "title": "Screenshot",
+            "type": "cmd",
+            "value": "grimblast copy area"
+        },
+        {
+            "icon": "apps",
+            "image": "file:///usr/share/icons/hicolor/128x128/apps/nvim.png",
+            "key": "app:org.neovim.nvim",
+            "subtitle": "App · Edit text files",
+            "terminal": false,
+            "title": "Neovim",
+            "type": "app",
+            "value": "nvim"
+        }
+    ],
+    "reminders": [
+    ],
+    "roam": "bar",
+    "seeded": true,
+    "shown": true,
+    "sleepAtNight": false,
+    "species": "fox",
+    "tricks": [
+        {
+            "cmd": "kitty",
+            "icon": "terminal",
+            "id": "t-terminal",
+            "name": "Terminal"
+        },
+        {
+            "cmd": "thunar",
+            "icon": "folder",
+            "id": "t-files",
+            "name": "Files"
+        },
+        {
+            "cmd": "firefox",
+            "icon": "language",
+            "id": "t-browser",
+            "name": "Browser"
+        },
+        {
+            "cmd": "grimblast copy area",
+            "icon": "screenshot_region",
+            "id": "t-shot",
+            "name": "Screenshot"
+        },
+        {
+            "cmd": "qs ipc call wallpaper toggle",
+            "icon": "wallpaper",
+            "id": "t-wall",
+            "name": "Wallpapers"
+        },
+        {
+            "cmd": "qs ipc call controlCenter changeVisible",
+            "icon": "tune",
+            "id": "t-control",
+            "name": "Control"
+        },
+        {
+            "cmd": "qs ipc call clipboardManager changeVisible",
+            "icon": "content_paste",
+            "id": "t-clip",
+            "name": "Clipboard"
+        },
+        {
+            "cmd": "qs ipc call notepad toggle",
+            "icon": "sticky_note_2",
+            "id": "t-notes",
+            "name": "Notepad"
+        },
+        {
+            "cmd": "qs ipc call themes desktop",
+            "icon": "palette",
+            "id": "t-themes",
+            "name": "Themes"
+        },
+        {
+            "cmd": "qs ipc call lockscreen lock",
+            "icon": "lock",
+            "id": "t-lock",
+            "name": "Lock"
+        }
+    ]
+}

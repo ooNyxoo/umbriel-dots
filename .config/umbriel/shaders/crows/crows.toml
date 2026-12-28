@@ -1,0 +1,18 @@
+# Crows on window open and close.
+
+[effects.preset.crows]
+kind = "animation"
+shader = "crows.glsl"
+
+[animation]
+enabled = true
+
+[animation.windows_in]
+effect = "crows"
+duration_ms = 500
+curve = "linear"
+
+[animation.windows_out]
+effect = "crows"
+duration_ms = 400
+curve = "linear"
