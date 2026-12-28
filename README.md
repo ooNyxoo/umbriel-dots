@@ -2,6 +2,8 @@
 
 My [Umbriel](https://github.com/noctalia-dev/umbriel) + [Noctalia](https://github.com/noctalia-dev/noctalia) rice.
 
+https://github.com/user-attachments/assets/7f5c2ffc-c8f8-43ac-a49f-72d309b41ddf
+
 ## What's inside
 
 | Piece | Location | Keybind |
