@@ -2,7 +2,7 @@
 
 My [Umbriel](https://github.com/noctalia-dev/umbriel) + [Noctalia](https://github.com/noctalia-dev/noctalia) rice.
 
-Link to Wallpapers [Wallpapers](https://github.com/ooNyxoo/Walls)
+Link to [Wallpapers](https://github.com/ooNyxoo/Walls)
 
 https://github.com/user-attachments/assets/7f5c2ffc-c8f8-43ac-a49f-72d309b41ddf
 
